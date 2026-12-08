@@ -1,0 +1,6 @@
+ďakujem za Vašu správu zo dňa {{datum_odpovede}}, v ktorej žiadate o overenie mojej totožnosti v súvislosti s mojou žiadosťou zo dňa {{datum_povodnej_ziadosti}}.
+
+Na overenie uvádzam tieto údaje, ktoré máte v súvislosti s mojím zmluvným vzťahom k dispozícii:
+{{overovacie_udaje}}
+
+Podľa čl. 12 ods. 6 GDPR môžete žiadať len doplňujúce informácie potrebné na potvrdenie totožnosti. Podľa usmernení Európskeho výboru pre ochranu údajov 01/2022 k právu na prístup je žiadanie kópie dokladu totožnosti spravidla neprimerané, ak totožnosť možno overiť inak. Ak napriek tomu trváte na kópii dokladu, uveďte, prosím, prečo sú vyššie uvedené údaje nedostatočné; v takom prípade Vám poskytnem kópiu so zakrytými údajmi, ktoré na overenie nie sú potrebné.

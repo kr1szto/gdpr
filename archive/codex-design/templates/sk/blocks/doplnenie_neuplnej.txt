@@ -1,0 +1,6 @@
+ďakujem za odpoveď zo dňa {{datum_odpovede}} na moju žiadosť zo dňa {{datum_povodnej_ziadosti}} (predmet: „{{predmet_povodnej_ziadosti}}“).
+
+Odpoveď však podľa môjho posúdenia nie je úplná. Chýbajú v nej najmä:
+{{chybajuce_polozky}}
+
+Žiadam o doplnenie chýbajúcich častí bez zbytočného odkladu. Ak niektorú časť neposkytnete, žiadam podľa čl. 12 ods. 4 GDPR o uvedenie dôvodov.

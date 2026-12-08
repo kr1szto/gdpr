@@ -1,0 +1,9 @@
+podľa čl. 21 ods. 1 nariadenia (EÚ) 2016/679 (ďalej len „GDPR“) namietam z dôvodov týkajúcich sa mojej konkrétnej situácie proti spracúvaniu mojich osobných údajov, ktoré vykonávate na základe oprávneného záujmu alebo plnenia úlohy vo verejnom záujme (čl. 6 ods. 1 písm. e) alebo f) GDPR).
+
+Spracúvanie, proti ktorému namietam:
+{{namietane_spracuvanie}}
+
+Dôvody týkajúce sa mojej konkrétnej situácie:
+{{dovod_namietky}}
+
+Žiadam, aby ste toto spracúvanie ukončili. Ak sa domnievate, že máte nevyhnutné oprávnené dôvody na spracúvanie, ktoré prevažujú nad mojimi záujmami, právami a slobodami, alebo dôvody na preukazovanie, uplatňovanie či obhajovanie právnych nárokov, žiadam o ich konkrétne uvedenie. Do posúdenia žiadam o obmedzenie spracúvania podľa čl. 18 ods. 1 písm. d) GDPR.

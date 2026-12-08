@@ -1,0 +1,3 @@
+
+---------- Pôvodná žiadosť ----------
+{{text_povodnej_ziadosti}}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/settings.schema.json",
+  "title": "Nastavenia aplikácie (Application Support/settings.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "uiLanguage"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "archivePath": {
+      "type": "string",
+      "description": "Absolútna cesta k archívu (jediné miesto s absolútnou cestou)."
+    },
+    "uiLanguage": {
+      "type": "string",
+      "enum": [
+        "sk"
+      ]
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "system",
+        "light",
+        "dark"
+      ]
+    },
+    "catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "installedVersion": {
+          "type": "integer"
+        },
+        "lastCheckedAt": {
+          "$ref": "common.schema.json#/$defs/dateTime"
+        },
+        "autoCheck": {
+          "type": "boolean"
+        }
+      }
+    },
+    "updates": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "autoCheck": {
+          "type": "boolean"
+        },
+        "lastCheckedAt": {
+          "$ref": "common.schema.json#/$defs/dateTime"
+        }
+      }
+    },
+    "onboarding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "completedAt": {
+          "$ref": "common.schema.json#/$defs/dateTime"
+        },
+        "disclaimerAcceptedAt": {
+          "$ref": "common.schema.json#/$defs/dateTime"
+        },
+        "cloudSyncWarningAcknowledgedAt": {
+          "$ref": "common.schema.json#/$defs/dateTime"
+        },
+        "fileVaultStatusAtSetup": {
+          "type": "string",
+          "enum": [
+            "on",
+            "off",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "reminders": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "daysBeforeDeadline": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30
+        }
+      }
+    }
+  }
+}

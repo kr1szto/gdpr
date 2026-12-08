@@ -1,0 +1,4 @@
+S pozdravom
+
+{{meno_priezvisko}}
+{{datum}}

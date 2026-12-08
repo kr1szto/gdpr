@@ -1,0 +1,7 @@
+Identifikácia dotknutej osoby:
+Meno a priezvisko: {{meno_priezvisko}}
+E-mail evidovaný u Vás: {{email}}
+Zákaznícke / zmluvné číslo: {{zakaznicke_cislo}}
+Telefónne číslo evidované u Vás: {{telefon}}
+Adresa evidovaná u Vás: {{adresa}}
+Dátum narodenia: {{datum_narodenia}}

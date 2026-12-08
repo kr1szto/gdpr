@@ -1,0 +1,5 @@
+dňa {{datum_povodnej_ziadosti}} som Vám zaslal/zaslala žiadosť podľa GDPR (predmet: „{{predmet_povodnej_ziadosti}}“). Jej kópiu uvádzam nižšie.
+
+Lehota na odpoveď podľa čl. 12 ods. 3 GDPR uplynula dňa {{datum_uplynutia_lehoty}}, a to bez toho, aby som dostal/dostala odpoveď alebo oznámenie o predĺžení lehoty.
+
+Žiadam o vybavenie žiadosti bez ďalšieho odkladu, najneskôr do {{nova_lehota}}. Ak žiadosť nevybavíte, zvážim podanie návrhu na začatie konania na Úrade na ochranu osobných údajov Slovenskej republiky (čl. 77 GDPR).

@@ -1,0 +1,5 @@
+Navrhovateľ (dotknutá osoba):
+Meno a priezvisko: {{meno_priezvisko}}
+Adresa: {{adresa}}
+E-mail: {{email}}
+Telefón: {{telefon}}

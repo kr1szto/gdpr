@@ -1,0 +1,6 @@
+Žiadam, aby kópia obsahovala najmä aj:
+   - údaje použité pri posúdení rizika a stanovení poistného, vrátane hodnotení a skóre;
+   - údaje o poistných udalostiach vrátane posudkov a dokumentácie;
+   - údaje o zdravotnom stave, ak ich spracúvate;
+   - údaje získané od iných poisťovní alebo zo spoločných databáz, a údaje, ktoré ste do nich poskytli;
+   - záznamy hovorov a inej komunikácie so mnou.

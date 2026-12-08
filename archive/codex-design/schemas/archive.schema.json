@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/archive.schema.json",
+  "title": "Metadáta archívu (archiv.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "archiveId",
+    "createdAt",
+    "createdWithAppVersion"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "archiveId": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "createdAt": {
+      "$ref": "common.schema.json#/$defs/dateTime"
+    },
+    "createdWithAppVersion": {
+      "type": "string"
+    },
+    "lastOpenedWithAppVersion": {
+      "type": "string"
+    },
+    "layoutVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Verzia štruktúry priečinkov (HANDOVER sekcia 5)."
+    }
+  }
+}

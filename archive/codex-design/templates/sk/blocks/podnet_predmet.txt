@@ -1,0 +1,7 @@
+Predmet návrhu:
+Dňa {{datum_povodnej_ziadosti}} som u prevádzkovateľa uplatnil/uplatnila tieto práva podľa nariadenia (EÚ) 2016/679 (GDPR): {{uplatnene_prava}}.
+
+Opis skutkového stavu:
+{{opis_skutkoveho_stavu}}
+
+Práva, ktoré podľa môjho názoru mali byť porušené: {{porusene_prava}}

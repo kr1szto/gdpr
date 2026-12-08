@@ -1,0 +1,1 @@
+Kópiu údajov žiadam v bežne používanom elektronickom formáte (napr. PDF pre dokumenty; CSV, JSON alebo XLSX pre tabuľkové údaje). Pri kódoch a skratkách v údajoch prosím uveďte ich vysvetlenie.

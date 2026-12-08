@@ -1,0 +1,646 @@
+{
+  "contacts": [
+    {
+      "id": "c1",
+      "sector": "Banky",
+      "name": "Slovenská sporiteľňa",
+      "controller": "Slovenská sporiteľňa, a. s.",
+      "email": "osobneudaje@slsp.sk",
+      "route": "privacy",
+      "source": "https://www.slsp.sk/sk/zmluvne-podmienky/osobne-udaje/pravidla-ochrany-sukromia-mobilne-aplikacie-privacy-policy",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c2",
+      "sector": "Banky",
+      "name": "VÚB banka",
+      "controller": "Všeobecná úverová banka, a.s.",
+      "email": "dpo@vub.sk",
+      "route": "privacy",
+      "source": "https://www.vub.sk/ludia/pravne-informacie/ochrana-osobnych-udajov.html",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c3",
+      "sector": "Banky",
+      "name": "Tatra banka / Raiffeisen banka",
+      "controller": "Tatra banka, a.s.",
+      "email": "dpo@tatrabanka.sk",
+      "route": "privacy",
+      "source": "https://www.tatrabanka.sk/files/archiv/sk/o-banke/pravne-informacie/Ako-chranime-vase-udaje-v-Tatra-banke.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c4",
+      "sector": "Banky",
+      "name": "ČSOB / bývalá 365.bank a Poštová banka",
+      "controller": "Československá obchodná banka, a.s.",
+      "email": "dpo@csob.sk",
+      "route": "privacy",
+      "source": "https://www.csob.sk/pravidla-ochrany-sukromia",
+      "note": "ČSOB je od 1. novembra 2026 nástupníkom 365.bank vrátane Poštovej banky.",
+      "secondary": "https://www.csob.sk/informacie-o-spracuvani-osobnych-udajov-klientov-365bank-a-postovej-banky"
+    },
+    {
+      "id": "c5",
+      "sector": "Banky",
+      "name": "UniCredit Bank",
+      "controller": "UniCredit Bank Czech Republic and Slovakia, a.s., pobočka zahraničnej banky",
+      "email": "dpo@unicreditgroup.cz",
+      "route": "privacy",
+      "source": "https://www.unicreditbank.sk/content/dam/cee2020-pws-sk/sk-dokumenty/ostatne/doleziteDokumenty/UCB_POUCENIE_O_OSOBNYCH_UDAJOCH_SK.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c6",
+      "sector": "Banky",
+      "name": "Prima banka",
+      "controller": "Prima banka Slovensko, a.s.",
+      "email": "info@primabanka.sk",
+      "route": "privacy",
+      "source": "https://www.primabanka.sk/preview-file/informacia-podla-cl-13-pre-klientov-a-ine-osoby-7531.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c7",
+      "sector": "Banky",
+      "name": "mBank",
+      "controller": "mBank S.A., pobočka zahraničnej banky",
+      "email": "dpo@mbank.sk",
+      "route": "request",
+      "source": "https://www.mbank.sk/gdpr/",
+      "note": "Pri niektorých podaniach banka žiada použiť e-mail registrovaný v mBank.",
+      "secondary": ""
+    },
+    {
+      "id": "c8",
+      "sector": "Banky",
+      "name": "Fio banka",
+      "controller": "Fio banka, a.s., pobočka zahraničnej banky",
+      "email": "poverenec@fio.cz",
+      "route": "privacy",
+      "source": "https://www-adm.fio.sk/docs/sk/obchodne_podmienky_fio_sk.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c9",
+      "sector": "Banky",
+      "name": "Prvá stavebná sporiteľňa",
+      "controller": "Prvá stavebná sporiteľňa, a. s.",
+      "email": "osobneudaje@pss.sk",
+      "route": "privacy",
+      "source": "https://www.pss.sk/wp-content/uploads/Informacia-o-spracuvani-osobnych-udajov-pre-klientov_4_2026.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c10",
+      "sector": "Poisťovne",
+      "name": "Allianz – Slovenská poisťovňa",
+      "controller": "Allianz – Slovenská poisťovňa, a. s.",
+      "email": "osobneudaje@allianz.sk",
+      "route": "request",
+      "source": "https://www.allianz.sk/content/dam/onemarketing/cee/azsk/ine-stranky/inform%C3%A1cie/inform%C3%A1cie-o-sprac%C3%BAvan%C3%AD-osobn%C3%BDch-%C3%BAdajov/klient/2023_07/202307_7-ZIADOST_KLIENT_v4_WEB.pdf",
+      "note": "Oficiálny formulár pri elektronickom podaní uvádza podpísanú naskenovanú prílohu.",
+      "secondary": ""
+    },
+    {
+      "id": "c11",
+      "sector": "Poisťovne",
+      "name": "KOOPERATIVA",
+      "controller": "KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group",
+      "email": "dpo@koop.sk",
+      "route": "privacy",
+      "source": "https://s3.koop.vshosting.cz/prod-kooperativa-media-documents/oostatne/informacie-o-spracuvani-osobnych-udajov-klienti-a-potencialni-klienti-31032020.pdf",
+      "note": "",
+      "secondary": "https://kooperativa.sk/ochrana-osobnych-udajov"
+    },
+    {
+      "id": "c12",
+      "sector": "Poisťovne",
+      "name": "Generali",
+      "controller": "Generali Česká pojišťovna a.s., pobočka poisťovne z iného členského štátu",
+      "email": "dpo.sk@generali.com",
+      "route": "privacy",
+      "source": "https://www.generali.sk/o-nas/informacie-o-spracuvani-osobnych-udajov/",
+      "note": "",
+      "secondary": "https://www.generali.sk/wp-content/uploads/2024/03/vseobecne-poistne-podmienky-pre-poistenie-vub.pdf"
+    },
+    {
+      "id": "c13",
+      "sector": "Poisťovne",
+      "name": "UNIQA",
+      "controller": "UNIQA pojišťovna, a.s., pobočka poisťovne z iného členského štátu",
+      "email": "osobneudaje@uniqa.sk",
+      "route": "privacy",
+      "source": "https://skody.uniqa.sk/files/dokumenty-stiahnutie/cestovne-poistenie/oznamenie-z-poistenia-mesk-letu-alebo-ineho-dopr-prostriedku-alebo-batoziny.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c14",
+      "sector": "Poisťovne",
+      "name": "NN Životná poisťovňa",
+      "controller": "NN Životná poisťovňa, a.s.",
+      "email": "dpo@nn.sk",
+      "route": "privacy",
+      "source": "https://www.nn.sk/files/archiv/sk-poistovna/klientska_zona/formulare/ZP_ODKUP_AS400.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c15",
+      "sector": "Poisťovne",
+      "name": "KOMUNÁLNA poisťovňa",
+      "controller": "KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group",
+      "email": "dpo@kpas.sk",
+      "route": "privacy",
+      "source": "https://www.kpas.sk/stranka/ochrana-osobnych-udajov",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c16",
+      "sector": "Poisťovne",
+      "name": "Union poisťovňa",
+      "controller": "Union poisťovňa, a. s.",
+      "email": "dataprotection@union.sk",
+      "route": "privacy",
+      "source": "https://www.union.sk/ochrana-osobnych-udajov/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c17",
+      "sector": "Poisťovne",
+      "name": "VšZP",
+      "controller": "Všeobecná zdravotná poisťovňa, a.s.",
+      "email": "zodpovednaosoba@vszp.sk",
+      "route": "privacy",
+      "source": "https://www.vszp.sk/files/o-nas/ochrana-osobnych-udajov/informacna-povinnost/vszp_prihlaska_poistenca_vpis.pdf",
+      "note": "",
+      "secondary": "https://www.vszp.sk/o-nas/ochrana-osobnych-udajov/ochrana-osobnych-udajov/prava-dotknutych-osob.html"
+    },
+    {
+      "id": "c18",
+      "sector": "Poisťovne",
+      "name": "Dôvera",
+      "controller": "DÔVERA zdravotná poisťovňa, a. s.",
+      "email": "osobneudaje@dovera.sk",
+      "route": "request",
+      "source": "https://www.dovera.sk/poistenec/potrebujem-poradit/o-dovere/uradna-tabula/informacie-o-spracuvani-osobnych-udajov",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c19",
+      "sector": "Poisťovne",
+      "name": "Union zdravotná poisťovňa",
+      "controller": "Union zdravotná poisťovňa, a. s.",
+      "email": "dataprotection@union.sk",
+      "route": "privacy",
+      "source": "https://www.union.sk/ochrana-osobnych-udajov-uzp/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c20",
+      "sector": "Telekomunikácie",
+      "name": "Slovak Telekom",
+      "controller": "Slovak Telekom, a.s.",
+      "email": "ochrana.dat@telekom.sk",
+      "route": "privacy",
+      "source": "https://www.telekom.sk/wiki/ostatne/osobne-udaje-web-a-cookies",
+      "note": "",
+      "secondary": "https://www.telekom.sk/documents/10179/20354862/Podmienky%2Bspracovania%2Bosobn%C3%BDch%2B%C3%BAdajov.pdf?srsltid=AfmBOoogGEu1Fo3qjBUtWz8snT1r0IKHSXxaVPH__zWkuLqo5TyIZX6P"
+    },
+    {
+      "id": "c21",
+      "sector": "Telekomunikácie",
+      "name": "Orange",
+      "controller": "Orange Slovensko, a.s.",
+      "email": "dpo@orange.sk",
+      "route": "request",
+      "source": "https://www.orange.sk/pomoc/gdpr/informacie-o-pravach-zakaznikov",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c22",
+      "sector": "Telekomunikácie",
+      "name": "O2",
+      "controller": "O2 Slovakia, s.r.o.",
+      "email": "",
+      "route": "official",
+      "source": "https://www.o2.sk/podpora/centrum-podpory/ako-nakupovat/ochrana-sukromia/osobne-udaje",
+      "note": "E-mail v zdroji slúži na overenie pri zmene zmluvných údajov. Postup si vyberte podľa konkrétneho práva.",
+      "secondary": "https://www.o2.sk/podpora/centrum-podpory/ako-nakupovat/ochrana-sukromia/osobne-udaje"
+    },
+    {
+      "id": "c23",
+      "sector": "Telekomunikácie",
+      "name": "4ka / SWAN",
+      "controller": "SWAN, a.s.",
+      "email": "dpo@swan.sk",
+      "route": "privacy",
+      "source": "https://www.4ka.sk/zasady-ochrany-osobnych-udajov-v-spolocnosti-swan-as/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c24",
+      "sector": "Telekomunikácie",
+      "name": "UPC",
+      "controller": "O2 Slovakia, s.r.o.",
+      "email": "post@upc.sk",
+      "route": "request",
+      "source": "https://www.shop.upc.sk/sk/zasady-ochrany-sukromia",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c25",
+      "sector": "Energetika",
+      "name": "ZSE",
+      "controller": "Energetika Slovensko, a.s.",
+      "email": "osobneudaje@zse.sk",
+      "route": "request",
+      "source": "https://www.zse.sk/gdpr",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c26",
+      "sector": "Energetika",
+      "name": "VSE",
+      "controller": "Energetika Slovensko, a.s.",
+      "email": "osobneudaje@vseas.sk",
+      "route": "request",
+      "source": "https://www.zse.sk/gdpr",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c27",
+      "sector": "Energetika",
+      "name": "SPP",
+      "controller": "Slovenský plynárenský priemysel, a.s.",
+      "email": "osobneudaje@spp.sk",
+      "route": "request",
+      "source": "https://www.spp.sk/ochrana-osobnych-udajov/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c28",
+      "sector": "Energetika",
+      "name": "SSE",
+      "controller": "Stredoslovenská energetika, a. s.",
+      "email": "dpo@sse.sk",
+      "route": "request",
+      "source": "https://www.sse.sk/buxus/docs/dokumenty/gdpr/IP-odberatelia-elektriny-plynu.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c29",
+      "sector": "Energetika",
+      "name": "MAGNA ENERGIA",
+      "controller": "MAGNA ENERGIA a.s.",
+      "email": "oou@magnaea.sk",
+      "route": "privacy",
+      "source": "https://www.magna-energia.sk/zasady-ochrany-osobnych-udajov/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c30",
+      "sector": "Energetika",
+      "name": "Západoslovenská distribučná",
+      "controller": "Západoslovenská distribučná, a. s.",
+      "email": "dpo@zsdis.sk",
+      "route": "privacy",
+      "source": "https://www.zsdis.sk/Uvod/Spolocnost/GDPR",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c31",
+      "sector": "Energetika",
+      "name": "Stredoslovenská distribučná",
+      "controller": "Stredoslovenská distribučná, a. s.",
+      "email": "gdprssd@ssd.sk",
+      "route": "request",
+      "source": "https://www.ssd.sk/ochrana-osobnych-udajov-a-cookies-1/vykon-prav-dotknutych-osob/postup-pri-vykone-prava-dotknutej-osoby?page_id=6124",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c32",
+      "sector": "Energetika",
+      "name": "Východoslovenská distribučná",
+      "controller": "Východoslovenská distribučná, a.s.",
+      "email": "osobneudaje@vsdas.sk",
+      "route": "privacy",
+      "source": "https://www.skupinazse.sk/documents/30732/VSD-ochrana-osobnych-udajov-PO.pdf",
+      "note": "Zdroj uvádza tento kontakt pre obchodných partnerov. Overte postup pre svoju službu.",
+      "secondary": ""
+    },
+    {
+      "id": "c33",
+      "sector": "Energetika",
+      "name": "SPP – distribúcia",
+      "controller": "SPP – distribúcia, a.s.",
+      "email": "gdpr@spp-distribucia.sk",
+      "route": "privacy",
+      "source": "https://www.spp-distribucia.sk/gdpr/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c34",
+      "sector": "E-shopy",
+      "name": "Alza.sk",
+      "controller": "Alza.cz a.s. / Alza.sk s.r.o. for instalment purchases",
+      "email": "",
+      "route": "official",
+      "source": "https://www.alza.sk/privacy-policy",
+      "note": "Prihláste sa do účtu Moja Alza alebo použite formulár pre osobné údaje uvedený v zásadách.",
+      "secondary": ""
+    },
+    {
+      "id": "c35",
+      "sector": "E-shopy",
+      "name": "NAY / bývalý DATART",
+      "controller": "NAY a.s.",
+      "email": "dpo@nay.sk",
+      "route": "privacy",
+      "source": "https://cdn.nay.sk/images/_orig/3/2301293.pdf",
+      "note": "",
+      "secondary": "https://obchody.heureka.sk/datart-sk/vydejni-mista/"
+    },
+    {
+      "id": "c36",
+      "sector": "E-shopy",
+      "name": "PLANEO",
+      "controller": "FAST PLUS, a.s.",
+      "email": "oou@planeo.sk",
+      "route": "privacy",
+      "source": "https://www.planeo.sk/o-spolocnosti/ochrana-osobnych-udajov",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c37",
+      "sector": "E-shopy",
+      "name": "Notino",
+      "controller": "Notino, s.r.o.",
+      "email": "dpo@notino.com",
+      "route": "request",
+      "source": "https://www.notino.sk/ochrana-osobnych-udajov/",
+      "note": "",
+      "secondary": "https://partner.notino.sk/uplne_pravidla_sutaze.pdf"
+    },
+    {
+      "id": "c38",
+      "sector": "E-shopy",
+      "name": "Allegro",
+      "controller": "Allegro sp. z o.o.",
+      "email": "iod@allegro.sk",
+      "route": "privacy",
+      "source": "https://policies.allegro.com/doc/9da0dca861b9f977b6a3883c5d6ab5dff56b74ee4c495794daa417e09c488f23",
+      "note": "",
+      "secondary": "https://allegro.sk/pomoc/pre-kupujucich/udaje-o-ucte-a-nastavenia/gdpr-prava-kupujuceho-podla-vseobecneho-nariadenia-o-ochrane-osobnych-udajov-gdpr-yPvdL1OBRi5"
+    },
+    {
+      "id": "c39",
+      "sector": "E-shopy",
+      "name": "Tesco",
+      "controller": "TESCO STORES SR, a.s.",
+      "email": "CE.DPO@tesco.com",
+      "route": "request",
+      "source": "https://www.tesco.sk/help/sk/pages/dokumenty/pravidla-pre-ochranu-osobnych-udajov-a-cookies/oznamenie-o-spracuvani-osobnych-udajov-pre-zakaznikov-vyuzivajucich-tesco-hned",
+      "note": "Citovaný kontakt sa vzťahuje na Tesco Hneď.",
+      "secondary": ""
+    },
+    {
+      "id": "c40",
+      "sector": "E-shopy",
+      "name": "Martinus",
+      "controller": "Martinus, s.r.o.",
+      "email": "osobne-udaje@martinus.sk",
+      "route": "request",
+      "source": "https://www.martinus.sk/pomoc/ochrana-sukromia",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c41",
+      "sector": "E-shopy",
+      "name": "Dr. Max",
+      "controller": "Dr.Max Holding SK, a.s. / Dr.Max 100 s.r.o.",
+      "email": "dpo@drmax.sk",
+      "route": "request",
+      "source": "https://cms-cdn.drmax.zone/media/sk/files/pagebuilder/pdf/2zasady-spracuvania-osobnych-udajov-dr.max_e-shop_v2.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c42",
+      "sector": "E-shopy",
+      "name": "IKEA",
+      "controller": "IKEA Bratislava, s.r.o.",
+      "email": "data.privacy.sk@ikea.com",
+      "route": "request",
+      "source": "https://www.ikea.com/sk/sk/customer-service/privacy-policy/",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c43",
+      "sector": "E-shopy",
+      "name": "Decathlon",
+      "controller": "Decathlon SK s. r. o.",
+      "email": "zodpovedna.osoba@decathlon.com",
+      "route": "privacy",
+      "source": "https://www.decathlon.sk/lp/i/pravidla-cookies",
+      "note": "Citovaný kontakt je uvedený pri ochrane osobných údajov v súvislosti s používaním webu.",
+      "secondary": "https://www.decathlon.sk/lp/i/spracovanie-osobnych-udajov"
+    },
+    {
+      "id": "c44",
+      "sector": "E-shopy",
+      "name": "GymBeam",
+      "controller": "GymBeam s.r.o.",
+      "email": "kristina.hoblakova@gymbeam.com",
+      "route": "privacy",
+      "source": "https://gymbeam.sk/content/ochrana-osobnych-udajov",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c45",
+      "sector": "E-shopy",
+      "name": "Datacomp",
+      "controller": "Datacomp s.r.o.",
+      "email": "obchod@datacomp.sk",
+      "route": "privacy",
+      "source": "https://datacomp.sk/podmienky.html",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c46",
+      "sector": "E-shopy",
+      "name": "Muziker",
+      "controller": "MUZIKER, a.s.",
+      "email": "gdpr@muziker.com",
+      "route": "request",
+      "source": "https://www.muziker.sk/zasady-ochrany-osobnych-udajov-vernostneho-programu-muziker-smile",
+      "note": "Citované dokumenty sa týkajú vernostného programu a newslettera.",
+      "secondary": "https://www.muziker.com/newsletter-privacy-policy"
+    },
+    {
+      "id": "c47",
+      "sector": "E-shopy",
+      "name": "Lidl",
+      "controller": "Lidl Slovenská republika s.r.o. / Lidl Stiftung & Co. KG",
+      "email": "hotline@lidl.sk",
+      "route": "privacy",
+      "source": "https://www.lidl.sk/static/assets/Pravidla-ochrany-osobnych-udajov-pre-onlineshop-a-aplikaciu-Lidl_FINAL-1229042.pdf",
+      "note": "",
+      "secondary": ""
+    },
+    {
+      "id": "c48",
+      "sector": "E-shopy",
+      "name": "Kaufland Global Marketplace",
+      "controller": "Kaufland e-commerce GmbH",
+      "email": "gdpr@kaufland-online.sk",
+      "route": "privacy",
+      "source": "https://www.kauflandglobalmarketplace.com/sk/datenschutz/",
+      "note": "Kontakt patrí online trhovisku. Kamenné predajne majú vlastný kontakt.",
+      "secondary": ""
+    }
+  ],
+  "templates": [
+    {
+      "id": "access",
+      "title": "Chcem kópiu svojich údajov",
+      "short": "Prístup k osobným údajom",
+      "article": "15",
+      "fields": null,
+      "subject": "Žiadosť o prístup k osobným údajom podľa článku 15 GDPR",
+      "body": "Žiadam o potvrdenie, či spracúvate moje osobné údaje. Ak ich spracúvate, žiadam o prvú kópiu osobných údajov, ktoré o mne spracúvate, a o tieto informácie:\n\n- Na aké účely údaje spracúvate a o aké kategórie údajov ide?\n- Komu ste údaje sprístupnili alebo plánujete sprístupniť? Žiadam o identifikáciu konkrétnych príjemcov, ak ju možno poskytnúť.\n- Ako dlho údaje uchovávate alebo podľa čoho dobu uchovávania určujete?\n- Odkiaľ máte údaje, ktoré ste nezískali priamo odo mňa?\n- Aké práva si môžem uplatniť a kde môžem podať sťažnosť?\n- Ak údaje prenášate do tretej krajiny alebo medzinárodnej organizácii, informujte ma o príslušných zárukách podľa článku 46 GDPR, ak sa uplatňujú.\n- Ak sa na mňa vzťahuje automatizované rozhodovanie podľa článku 22 ods. 1 alebo 4 GDPR, žiadam zrozumiteľné informácie o použitom postupe, význame a predpokladaných dôsledkoch pre mňa.\n\n[Voliteľné spresnenie: Žiadosť sa týka najmä údajov z obdobia od … do …, vrátane … .]"
+    },
+    {
+      "id": "correct",
+      "title": "Chcem opraviť nesprávny údaj",
+      "short": "Oprava údajov",
+      "article": "16",
+      "fields": [
+        "Čo je nesprávne?",
+        "Aký je správny údaj?"
+      ],
+      "subject": "Žiadosť o opravu osobných údajov podľa článku 16 GDPR",
+      "body": "Žiadam o opravu alebo doplnenie týchto osobných údajov: [ktorý údaj je nesprávny alebo neúplný a kde sa nachádza, ak to viem]. Správny alebo doplnený údaj je [správny údaj]. [Ak je to potrebné: správnosť údaja podporuje … .]\n\nProsím o potvrdenie vykonanej opravy alebo doplnenia."
+    },
+    {
+      "id": "erase",
+      "title": "Chcem vymazať údaje",
+      "short": "Výmaz údajov",
+      "article": "17",
+      "fields": [
+        "Ktoré údaje?",
+        "Prečo žiadate o výmaz?"
+      ],
+      "subject": "Žiadosť o výmaz osobných údajov podľa článku 17 GDPR",
+      "body": "Žiadam o výmaz [konkrétne údaje, účet, záznamy alebo údaje spracúvané na určitý účel]. Dôvodom je, že [údaje už na daný účel nepotrebujete / odvolávam súhlas a na spracúvanie týchto údajov nemáte iný právny základ / namietam priame marketingové spracúvanie / údaje sa spracúvajú nezákonne – stručne prečo / iný dôvod podľa článku 17 ods. 1 GDPR].\n\nAk sa na časť údajov vzťahuje výnimka z práva na výmaz, žiadam o výmaz ostatných údajov. Pri údajoch, ktoré si ponecháte, prosím uveďte ich rozsah, dôvod a predpokladanú dobu uchovávania alebo kritériá jej určenia."
+    },
+    {
+      "id": "restrict",
+      "title": "Chcem dočasne obmedziť používanie údajov",
+      "short": "Obmedzenie spracúvania",
+      "article": "18",
+      "fields": [
+        "Ktoré údaje a na aký účel?",
+        "Prečo žiadate o obmedzenie?"
+      ],
+      "subject": "Žiadosť o obmedzenie spracúvania podľa článku 18 GDPR",
+      "body": "Žiadam o obmedzenie spracúvania [údaje a dotknutý účel]. Dôvodom je, že [spochybňujem správnosť údajov a žiadam obmedzenie počas overovania / spracúvanie je nezákonné a žiadam obmedzenie namiesto výmazu / údaje už nepotrebujete, ale potrebujem ich na uplatnenie alebo obhajobu právneho nároku / podal som námietku podľa článku 21 ods. 1 a čakám na posúdenie].\n\nProsím o potvrdenie obmedzenia a o oznámenie vopred, ak ho plánujete zrušiť."
+    },
+    {
+      "id": "recipients",
+      "title": "Chcem vedieť, komu oznámili zmenu",
+      "short": "Informácia o príjemcoch",
+      "article": "19",
+      "fields": [
+        "Aké opatrenie ste žiadali?",
+        "Dátum alebo číslo pôvodnej žiadosti"
+      ],
+      "subject": "Žiadosť o informáciu o príjemcoch podľa článku 19 GDPR",
+      "body": "V súvislosti s [opravou / výmazom / obmedzením spracúvania] mojich osobných údajov, o ktoré som požiadal [dátum alebo číslo žiadosti], žiadam o informáciu o príjemcoch, ktorým ste dotknuté údaje poskytli, a o tom, či ste ich o vykonanom opatrení informovali. Ak ste oznámenie niektorému príjemcovi nevykonali, prosím o uvedenie dôvodu.\n\n*Tento text môžete pripojiť aj k žiadosti podľa článku 16, 17 alebo 18.*"
+    },
+    {
+      "id": "portability",
+      "title": "Chcem preniesť svoje údaje",
+      "short": "Prenosnosť údajov",
+      "article": "20",
+      "fields": null,
+      "subject": "Žiadosť o prenosnosť osobných údajov podľa článku 20 GDPR",
+      "body": "Žiadam o poskytnutie osobných údajov, ktoré som vám poskytol v súvislosti s [služba alebo účet] a ktoré spracúvate automatizovane na základe [súhlasu / zmluvy]. Prosím o ich poskytnutie v štruktúrovanom, bežne používanom a strojovo čitateľnom formáte, napríklad CSV alebo JSON, ak je to pre dané údaje vhodné.\n\n[Voliteľne, ak chcete priamy prenos: Ak je to technicky možné, žiadam o priamy prenos týchto údajov prevádzkovateľovi [názov a údaje na bezpečný prenos].]"
+    },
+    {
+      "id": "marketing",
+      "title": "Nechcem dostávať reklamu",
+      "short": "Námietka proti priamemu marketingu",
+      "article": "21 ods. 2",
+      "fields": null,
+      "subject": "Námietka proti spracúvaniu na účely priameho marketingu podľa GDPR",
+      "body": "Namietam proti spracúvaniu mojich osobných údajov na účely priameho marketingu, vrátane profilovania súvisiaceho s takýmto marketingom. Žiadam, aby ste moje osobné údaje na tieto účely prestali spracúvať. Dotknutý kontakt alebo účet je [e-mail, telefónne číslo alebo identifikátor účtu].\n\nProsím o potvrdenie, že ste túto námietku zohľadnili."
+    },
+    {
+      "id": "object",
+      "title": "Namietam používanie svojich údajov",
+      "short": "Námietka vzhľadom na konkrétnu situáciu",
+      "article": "21 ods. 1",
+      "fields": [
+        "Proti čomu namietate?",
+        "Čím sa vás to konkrétne dotýka?"
+      ],
+      "subject": "Námietka proti spracúvaniu osobných údajov podľa článku 21 ods. 1 GDPR",
+      "body": "Namietam proti spracúvaniu mojich osobných údajov na účel [opíšte spracúvanie alebo účel], ktoré vykonávate na základe [oprávneného záujmu / verejného záujmu alebo výkonu verejnej moci]. Dôvody súvisiace s mojou konkrétnou situáciou sú [opíšte konkrétne okolnosti a dôsledky pre vás].\n\nŽiadam o ukončenie tohto spracúvania, ak nepreukážete dôvody na jeho pokračovanie podľa článku 21 ods. 1 GDPR. Do posúdenia námietky žiadam o obmedzenie spracúvania podľa článku 18 ods. 1 písm. d) GDPR."
+    },
+    {
+      "id": "automated",
+      "title": "Chcem, aby rozhodnutie preskúmal človek",
+      "short": "Automatizované rozhodnutie",
+      "article": "22",
+      "fields": [
+        "Ktorého rozhodnutia sa to týka?",
+        "Aký vplyv na vás má?"
+      ],
+      "subject": "Žiadosť o informáciu a preskúmanie automatizovaného rozhodnutia podľa GDPR",
+      "body": "Žiadosť sa týka rozhodnutia [rozhodnutie a dátum alebo číslo prípadu], ktoré má pre mňa [právny alebo podobne významný účinok].\n\nProsím o potvrdenie, či bolo rozhodnutie založené výlučne na automatizovanom spracúvaní vrátane prípadného profilovania a na akej výnimke podľa článku 22 ods. 2 GDPR sa zakladá. Podľa článku 15 ods. 1 písm. h) GDPR žiadam aj o zrozumiteľné informácie o použitom postupe, význame a predpokladaných dôsledkoch rozhodovania pre mňa.\n\nAk sa rozhodnutie zakladá na nevyhnutnosti pre uzavretie alebo plnenie zmluvy alebo na mojom výslovnom súhlase, žiadam o preskúmanie rozhodnutia človekom, možnosť vyjadriť svoje stanovisko a napadnúť rozhodnutie. Moje stanovisko je [doplňte]. Ak je rozhodnutie povolené právnym predpisom, žiadam uviesť tento predpis a vysvetliť, ako môžem využiť záruky, ktoré stanovuje."
+    },
+    {
+      "id": "consent",
+      "title": "Chcem odvolať súhlas",
+      "short": "Odvolanie súhlasu",
+      "article": "7 ods. 3",
+      "fields": [
+        "Ktorý súhlas odvolávate?",
+        "Kde a kedy ste ho udelili?"
+      ],
+      "subject": "Odvolanie súhlasu so spracúvaním osobných údajov podľa GDPR",
+      "body": "Odvolávam súhlas so spracúvaním svojich osobných údajov na účel [konkrétny účel alebo súhlas]. Tento súhlas som udelil [kde a kedy, ak to viem]. Žiadam o ukončenie spracúvania založeného na tomto súhlase a o potvrdenie jeho odvolania."
+    }
+  ],
+  "date": "29. 11. 2026"
+}

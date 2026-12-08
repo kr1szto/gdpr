@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/artifact.schema.json",
+  "title": "Prijatý alebo priložený súbor",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "requestId",
+    "originalFilename",
+    "storedPath",
+    "mediaType",
+    "sizeBytes",
+    "sha256",
+    "importedAt",
+    "textExtraction"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "requestId": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "correspondenceId": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "originalFilename": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "storedPath": {
+      "$ref": "common.schema.json#/$defs/relativePath"
+    },
+    "mediaType": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "sizeBytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sha256": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "importedAt": {
+      "$ref": "common.schema.json#/$defs/dateTime"
+    },
+    "textExtraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "pending",
+            "done",
+            "failed",
+            "unsupported"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "enum": [
+            "plain",
+            "eml",
+            "pdf_text",
+            "ocr",
+            "csv",
+            "json",
+            "other"
+          ]
+        },
+        "path": {
+          "$ref": "common.schema.json#/$defs/relativePath"
+        },
+        "extractedAt": {
+          "$ref": "common.schema.json#/$defs/dateTime"
+        },
+        "error": {
+          "type": "string",
+          "maxLength": 1000
+        }
+      }
+    },
+    "userTags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 60
+      },
+      "description": "Napr. 'zdravotné údaje', 'lokalizačné údaje'."
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 4000
+    }
+  }
+}

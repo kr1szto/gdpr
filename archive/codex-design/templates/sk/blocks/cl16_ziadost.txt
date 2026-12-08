@@ -1,0 +1,7 @@
+na základe čl. 16 nariadenia (EÚ) 2016/679 (ďalej len „GDPR“) žiadam o opravu nesprávnych osobných údajov, ktoré sa ma týkajú, a o doplnenie neúplných údajov.
+
+Nesprávne alebo neúplné údaje:
+{{nespravne_udaje}}
+
+Správne údaje:
+{{spravne_udaje}}

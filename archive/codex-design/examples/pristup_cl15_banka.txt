@@ -1,0 +1,51 @@
+Predmet: Žiadosť o prístup k osobným údajom a o ich kópiu podľa čl. 15 GDPR
+
+Dobrý deň,
+
+na základe čl. 15 nariadenia (EÚ) 2016/679 (všeobecné nariadenie o ochrane údajov, ďalej len „GDPR“) uplatňujem svoje právo na prístup k osobným údajom a žiadam Vás o:
+
+1. Potvrdenie, či spracúvate osobné údaje, ktoré sa ma týkajú.
+
+2. Kópiu všetkých mojich osobných údajov, ktoré spracúvate (čl. 15 ods. 3 GDPR). Žiadam o verné a zrozumiteľné vyhotovenie všetkých údajov, a to vrátane:
+   - údajov, ktoré ste získali odo mňa,
+   - údajov, ktoré ste o mne získali z iných zdrojov,
+   - údajov, ktoré ste o mne vytvorili alebo odvodili (napr. hodnotenia, skóre, segmenty, profily, poznámky),
+   - výpisov z dokumentov alebo databáz, ak sú potrebné na pochopenie kontextu spracúvaných údajov.
+
+3. Tieto informácie (čl. 15 ods. 1 GDPR):
+   a) účely spracúvania, a pri každom účele aj kategórie údajov a právny základ spracúvania;
+   b) kategórie dotknutých osobných údajov;
+   c) príjemcov, ktorým boli alebo budú moje osobné údaje poskytnuté, najmä príjemcov v tretích krajinách alebo medzinárodné organizácie. Žiadam o uvedenie konkrétnych príjemcov; len ak to nie je možné, uveďte kategórie príjemcov a dôvod;
+   d) dobu, počas ktorej budú osobné údaje uchovávané, alebo kritériá na jej určenie, a to pre jednotlivé účely;
+   e) informáciu o existencii práva požadovať opravu, vymazanie alebo obmedzenie spracúvania a práva namietať proti spracúvaniu;
+   f) informáciu o práve podať sťažnosť dozornému orgánu;
+   g) ak osobné údaje neboli získané odo mňa, všetky dostupné informácie o ich zdroji;
+   h) informáciu o existencii automatizovaného rozhodovania vrátane profilovania podľa čl. 22 ods. 1 a 4 GDPR a v týchto prípadoch zmysluplné informácie o použitom postupe, ako aj význam a predpokladané dôsledky takého spracúvania pre mňa.
+
+4. Ak sa moje osobné údaje prenášajú do tretej krajiny alebo medzinárodnej organizácii, informácie o primeraných zárukách podľa čl. 46 GDPR (čl. 15 ods. 2 GDPR).
+
+Žiadam, aby kópia obsahovala najmä aj:
+   - interné hodnotenia bonity, scoring a rizikové hodnotenia, ktoré sa ma týkajú;
+   - údaje, ktoré ste o mne poskytli do registrov klientskych informácií (napr. SRBI, NRKI) alebo z nich získali;
+   - záznamy telefonických hovorov a inej komunikácie so mnou;
+   - záznamy o prihláseniach a používaní internetbankingu a mobilnej aplikácie (čas, zariadenie, IP adresa).
+
+Kópiu údajov žiadam v bežne používanom elektronickom formáte (napr. PDF pre dokumenty; CSV, JSON alebo XLSX pre tabuľkové údaje). Pri kódoch a skratkách v údajoch prosím uveďte ich vysvetlenie.
+
+Identifikácia dotknutej osoby:
+Meno a priezvisko: Ján Vzorový
+E-mail evidovaný u Vás: jan.vzorovy@example.sk
+Zákaznícke / zmluvné číslo: 123456789
+
+Žiadosť posielam z e-mailovej adresy, ktorú máte evidovanú v súvislosti s mojím zmluvným vzťahom. Ak budete mať odôvodnené pochybnosti o mojej totožnosti (čl. 12 ods. 6 GDPR), uveďte, prosím, aké konkrétne doplňujúce informácie na overenie potrebujete. Žiadam len o také informácie, ktoré sú na overenie primerané a nevyhnutné.
+
+Podľa čl. 12 ods. 3 GDPR ste povinní poskytnúť mi informácie o opatreniach prijatých na základe tejto žiadosti bez zbytočného odkladu, najneskôr do jedného mesiaca od jej doručenia. Ak lehotu z dôvodu zložitosti alebo počtu žiadostí predĺžite, informujte ma o tom spolu s dôvodmi v rámci tejto jednomesačnej lehoty. Ak žiadosti nevyhoviete, informujte ma podľa čl. 12 ods. 4 GDPR o dôvodoch a o možnosti podať sťažnosť dozornému orgánu. Vybavenie žiadosti je podľa čl. 12 ods. 5 GDPR bezplatné.
+
+Keďže žiadosť podávam elektronicky, žiadam o poskytnutie odpovede elektronicky (čl. 12 ods. 3 GDPR), a to e-mailom na adresu jan.vzorovy@example.sk alebo prostredníctvom zabezpečeného odkazu na stiahnutie.
+
+Prosím o potvrdenie prijatia tejto žiadosti.
+
+S pozdravom
+
+Ján Vzorový
+20. 10. 2026

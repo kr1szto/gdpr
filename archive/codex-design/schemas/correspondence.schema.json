@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/correspondence.schema.json",
+  "title": "Korešpondencia k žiadosti",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "requestId",
+    "direction",
+    "kind",
+    "date",
+    "audit"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "requestId": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "direction": {
+      "type": "string",
+      "enum": [
+        "outgoing",
+        "incoming"
+      ]
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "request",
+        "acknowledgement",
+        "identity_request",
+        "identity_reply",
+        "extension_notice",
+        "response",
+        "partial_response",
+        "refusal",
+        "reminder",
+        "complaint",
+        "other"
+      ]
+    },
+    "date": {
+      "$ref": "common.schema.json#/$defs/dateTime"
+    },
+    "from": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "to": {
+      "type": "string",
+      "maxLength": 1000
+    },
+    "subject": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "originalPath": {
+      "$ref": "common.schema.json#/$defs/relativePath",
+      "description": "Originál (.eml), ak existuje."
+    },
+    "originalSha256": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "textPath": {
+      "$ref": "common.schema.json#/$defs/relativePath"
+    },
+    "artifactIds": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/ulid"
+      }
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 4000
+    },
+    "audit": {
+      "$ref": "common.schema.json#/$defs/auditStamp"
+    }
+  }
+}

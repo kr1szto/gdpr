@@ -1,0 +1,9 @@
+3. Tieto informácie (čl. 15 ods. 1 GDPR):
+   a) účely spracúvania, a pri každom účele aj kategórie údajov a právny základ spracúvania;
+   b) kategórie dotknutých osobných údajov;
+   c) príjemcov, ktorým boli alebo budú moje osobné údaje poskytnuté, najmä príjemcov v tretích krajinách alebo medzinárodné organizácie. Žiadam o uvedenie konkrétnych príjemcov; len ak to nie je možné, uveďte kategórie príjemcov a dôvod;
+   d) dobu, počas ktorej budú osobné údaje uchovávané, alebo kritériá na jej určenie, a to pre jednotlivé účely;
+   e) informáciu o existencii práva požadovať opravu, vymazanie alebo obmedzenie spracúvania a práva namietať proti spracúvaniu;
+   f) informáciu o práve podať sťažnosť dozornému orgánu;
+   g) ak osobné údaje neboli získané odo mňa, všetky dostupné informácie o ich zdroji;
+   h) informáciu o existencii automatizovaného rozhodovania vrátane profilovania podľa čl. 22 ods. 1 a 4 GDPR a v týchto prípadoch zmysluplné informácie o použitom postupe, ako aj význam a predpokladané dôsledky takého spracúvania pre mňa.

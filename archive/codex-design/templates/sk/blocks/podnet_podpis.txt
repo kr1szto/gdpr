@@ -1,0 +1,5 @@
+
+V {{miesto}} dňa {{datum}}
+
+{{meno_priezvisko}}
+(podpis)

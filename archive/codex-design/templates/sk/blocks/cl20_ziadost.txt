@@ -1,0 +1,3 @@
+Žiadam o poskytnutie osobných údajov, ktoré sa ma týkajú a ktoré pochádzajú odo mňa, v štruktúrovanom, bežne používanom a strojovo čitateľnom formáte (napr. CSV, JSON alebo XML). Žiadosť sa vzťahuje na údaje spracúvané na základe môjho súhlasu alebo na základe zmluvy, ak sa spracúvanie vykonáva automatizovanými prostriedkami (čl. 20 ods. 1 GDPR).
+
+Za údaje pochádzajúce odo mňa považujem údaje, ktoré som Vám aktívne poskytol/poskytla, ako aj údaje vzniknuté pozorovaním mojej činnosti pri používaní Vašich služieb (napr. história transakcií, spotreby, nákupov alebo používania služby).

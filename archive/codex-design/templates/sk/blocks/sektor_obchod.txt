@@ -1,0 +1,6 @@
+Žiadam, aby kópia obsahovala najmä aj:
+   - históriu nákupov a objednávok;
+   - údaje z vernostného programu;
+   - profily, segmenty a záujmy, ktoré ste mi priradili, a údaje použité na personalizáciu ponúk;
+   - online identifikátory a údaje o správaní na webe a v aplikácii, ktoré ste spojili s mojím účtom alebo so mnou;
+   - záznam o udelených a odvolaných súhlasoch a marketingových preferenciách.

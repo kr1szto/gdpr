@@ -1,0 +1,4 @@
+Žiadam, aby kópia obsahovala najmä aj:
+   - údaje o spotrebe a odpočtoch vrátane údajov z inteligentných meracích systémov, ak ich spracúvate;
+   - údaje o platbách, upomienkach a hodnotení platobnej disciplíny;
+   - záznamy hovorov so zákazníckou linkou a inej komunikácie so mnou.

@@ -1,0 +1,4 @@
+Návrh smeruje proti:
+{{prevadzkovatel_pravny_nazov}}
+IČO: {{prevadzkovatel_ico}}
+Sídlo: {{prevadzkovatel_adresa}}

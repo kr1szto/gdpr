@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/controller.schema.json",
+  "title": "Prevádzkovateľ",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "category",
+    "country",
+    "contacts",
+    "origin",
+    "verification"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/slug"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "Názov, ktorý pozná laik (značka)."
+    },
+    "legalName": {
+      "type": "string",
+      "maxLength": 300,
+      "description": "Obchodné meno prevádzkovateľa."
+    },
+    "ico": {
+      "type": "string",
+      "pattern": "^[0-9]{8}$"
+    },
+    "category": {
+      "$ref": "common.schema.json#/$defs/controllerCategory"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "website": {
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "allowedEmailDomains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$"
+      },
+      "description": "Domény, z ktorých/na ktoré je komunikácia očakávaná. Používa sa na varovanie pri nezhode domény príjemcu."
+    },
+    "privacyPolicyUrl": {
+      "$ref": "common.schema.json#/$defs/url"
+    },
+    "contacts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "dpo_email",
+              "privacy_email",
+              "general_email",
+              "web_form",
+              "postal"
+            ]
+          },
+          "email": {
+            "$ref": "common.schema.json#/$defs/email"
+          },
+          "url": {
+            "$ref": "common.schema.json#/$defs/url"
+          },
+          "postalAddress": {
+            "$ref": "common.schema.json#/$defs/postalAddress"
+          },
+          "preferred": {
+            "type": "boolean"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "enum": [
+                    "dpo_email",
+                    "privacy_email",
+                    "general_email"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "email"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "web_form"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "url"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "postal"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "postalAddress"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "catalog",
+        "user",
+        "test"
+      ],
+      "description": "test = len vývojové záznamy, v produkčnom builde sa nezobrazujú."
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "unverified",
+            "outdated"
+          ]
+        },
+        "verifiedAt": {
+          "$ref": "common.schema.json#/$defs/calendarDate"
+        },
+        "sourceUrl": {
+          "$ref": "common.schema.json#/$defs/url"
+        },
+        "verifiedBy": {
+          "type": "string",
+          "maxLength": 100
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "verifiedAt",
+          "sourceUrl"
+        ]
+      }
+    },
+    "hints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 500
+      },
+      "description": "Rady pre laika (napr. 'firma preferuje webový formulár, e-mail je však prípustný')."
+    },
+    "audit": {
+      "$ref": "common.schema.json#/$defs/auditStamp"
+    }
+  }
+}

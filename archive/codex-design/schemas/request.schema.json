@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/request.schema.json",
+  "title": "Žiadosť (ziadost.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "relationshipId",
+    "controllerId",
+    "goal",
+    "rights",
+    "template",
+    "recipient",
+    "subject",
+    "bodyText",
+    "bodySha256",
+    "status",
+    "statusHistory",
+    "audit"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "relationshipId": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "controllerId": {
+      "$ref": "common.schema.json#/$defs/slug"
+    },
+    "parentRequestId": {
+      "$ref": "common.schema.json#/$defs/ulid",
+      "description": "Pre nadväzujúce dokumenty (urgencia, doplnenie, podnet) odkaz na pôvodnú žiadosť."
+    },
+    "goal": {
+      "type": "string",
+      "description": "Kód cieľa z templates/manifest.json → goals[].id"
+    },
+    "rights": {
+      "type": "array",
+      "minItems": 0,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/rightCode"
+      }
+    },
+    "template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "selectedBlocks"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "selectedBlocks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "legalReviewStatus": {
+          "type": "string",
+          "enum": [
+            "unreviewed",
+            "reviewed"
+          ]
+        },
+        "userEdited": {
+          "type": "boolean",
+          "description": "true, ak používateľ upravil vygenerovaný text."
+        }
+      }
+    },
+    "variables": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "maxLength": 10000
+      },
+      "description": "Hodnoty premenných použité pri renderovaní."
+    },
+    "recipient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contactType"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "email": {
+          "$ref": "common.schema.json#/$defs/email"
+        },
+        "url": {
+          "$ref": "common.schema.json#/$defs/url"
+        },
+        "postalAddress": {
+          "$ref": "common.schema.json#/$defs/postalAddress"
+        },
+        "contactType": {
+          "type": "string",
+          "enum": [
+            "dpo_email",
+            "privacy_email",
+            "general_email",
+            "web_form",
+            "postal"
+          ]
+        },
+        "catalogVersion": {
+          "type": "integer"
+        },
+        "verifiedAt": {
+          "$ref": "common.schema.json#/$defs/calendarDate"
+        },
+        "domainMismatchAcknowledged": {
+          "type": "boolean",
+          "description": "Používateľ potvrdil varovanie o nezhode domény."
+        }
+      }
+    },
+    "subject": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "bodyText": {
+      "type": "string",
+      "maxLength": 50000
+    },
+    "bodySha256": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "channel": {
+      "type": "string",
+      "enum": [
+        "mailto",
+        "clipboard",
+        "eml",
+        "web_form",
+        "postal",
+        "other"
+      ]
+    },
+    "sentAt": {
+      "$ref": "common.schema.json#/$defs/dateTime"
+    },
+    "receivedAtAssumed": {
+      "$ref": "common.schema.json#/$defs/calendarDate",
+      "description": "Predpokladaný dátum doručenia (pri e-maile = deň odoslania)."
+    },
+    "deadlines": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "base",
+        "isEstimate",
+        "holidaysDataVersion"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "common.schema.json#/$defs/calendarDate"
+        },
+        "base": {
+          "$ref": "common.schema.json#/$defs/calendarDate"
+        },
+        "extended": {
+          "$ref": "common.schema.json#/$defs/calendarDate"
+        },
+        "restartReason": {
+          "type": "string",
+          "enum": [
+            "identity_verification"
+          ],
+          "description": "Ak bol začiatok lehoty posunutý."
+        },
+        "isEstimate": {
+          "type": "boolean"
+        },
+        "holidaysDataVersion": {
+          "type": "string"
+        }
+      }
+    },
+    "status": {
+      "$ref": "common.schema.json#/$defs/requestStatus"
+    },
+    "statusHistory": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "status",
+          "at"
+        ],
+        "properties": {
+          "status": {
+            "$ref": "common.schema.json#/$defs/requestStatus"
+          },
+          "at": {
+            "$ref": "common.schema.json#/$defs/dateTime"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "correspondenceId": {
+            "$ref": "common.schema.json#/$defs/ulid"
+          }
+        }
+      }
+    },
+    "userAssessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "complete": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "partly",
+            "no",
+            "unknown"
+          ]
+        },
+        "missingItems": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 200
+          }
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 4000
+        }
+      }
+    },
+    "audit": {
+      "$ref": "common.schema.json#/$defs/auditStamp"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "not": {
+              "enum": [
+                "draft",
+                "withdrawn"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "sentAt",
+          "receivedAtAssumed",
+          "deadlines",
+          "channel"
+        ]
+      }
+    }
+  ]
+}

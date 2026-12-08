@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/catalog.schema.json",
+  "title": "Katalóg prevádzkovateľov (catalog.json + catalog.json.sig)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "catalogVersion",
+    "generatedAt",
+    "controllers"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "catalogVersion": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Monotónne rastie. Aplikácia odmietne nižšiu alebo rovnakú verziu (anti-rollback)."
+    },
+    "generatedAt": {
+      "$ref": "common.schema.json#/$defs/dateTime"
+    },
+    "controllers": {
+      "type": "array",
+      "items": {
+        "$ref": "controller.schema.json"
+      }
+    }
+  }
+}

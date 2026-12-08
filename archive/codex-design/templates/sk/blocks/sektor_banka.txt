@@ -1,0 +1,5 @@
+Žiadam, aby kópia obsahovala najmä aj:
+   - interné hodnotenia bonity, scoring a rizikové hodnotenia, ktoré sa ma týkajú;
+   - údaje, ktoré ste o mne poskytli do registrov klientskych informácií (napr. SRBI, NRKI) alebo z nich získali;
+   - záznamy telefonických hovorov a inej komunikácie so mnou;
+   - záznamy o prihláseniach a používaní internetbankingu a mobilnej aplikácie (čas, zariadenie, IP adresa).

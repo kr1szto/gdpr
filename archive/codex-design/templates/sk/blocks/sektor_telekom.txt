@@ -1,0 +1,5 @@
+Žiadam, aby kópia obsahovala najmä aj:
+   - prevádzkové a lokalizačné údaje, ktoré o mne uchovávate, v rozsahu, v akom ich môžete poskytnúť;
+   - údaje o používaní služieb a zariadení;
+   - záznamy hovorov so zákazníckou linkou a inej komunikácie so mnou;
+   - profily, segmenty a hodnotenia používané na marketing alebo na posúdenie bonity.

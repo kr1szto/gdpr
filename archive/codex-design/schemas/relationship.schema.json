@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/relationship.schema.json",
+  "title": "Vzťah používateľa s prevádzkovateľom (vztah.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "controllerId",
+    "controllerOrigin",
+    "active",
+    "audit"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/ulid"
+    },
+    "controllerId": {
+      "$ref": "common.schema.json#/$defs/slug"
+    },
+    "controllerOrigin": {
+      "type": "string",
+      "enum": [
+        "catalog",
+        "user"
+      ]
+    },
+    "label": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "Vlastné pomenovanie, napr. 'Bežný účet', 'Mobil - paušál'."
+    },
+    "customerNumbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "value"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "value": {
+            "type": "string",
+            "maxLength": 120
+          }
+        }
+      }
+    },
+    "emailUsed": {
+      "$ref": "common.schema.json#/$defs/email",
+      "description": "E-mail, ktorý má firma evidovaný. Žiadosti sa odporúča posielať z neho."
+    },
+    "phoneUsed": {
+      "type": "string",
+      "pattern": "^\\+?[0-9 ]{6,20}$"
+    },
+    "addressUsed": {
+      "$ref": "common.schema.json#/$defs/postalAddress"
+    },
+    "since": {
+      "$ref": "common.schema.json#/$defs/calendarDate"
+    },
+    "until": {
+      "$ref": "common.schema.json#/$defs/calendarDate"
+    },
+    "active": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 4000
+    },
+    "audit": {
+      "$ref": "common.schema.json#/$defs/auditStamp"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gdpr-asistent.local/schemas/common.schema.json",
+  "title": "Spoločné definície",
+  "$defs": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Verzia schémy súboru. Zmena vyžaduje migráciu."
+    },
+    "ulid": {
+      "type": "string",
+      "pattern": "^[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "calendarDate": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "dateTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 254
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "description": "Cesta relatívna ku koreňu archívu. Bez '..', bez úvodného '/'.",
+      "pattern": "^(?!/)(?!.*(^|/)\\.\\.(/|$))[A-Za-z0-9._/-]+$",
+      "maxLength": 400
+    },
+    "rightCode": {
+      "type": "string",
+      "enum": [
+        "art7_3",
+        "art15",
+        "art16",
+        "art17",
+        "art18",
+        "art20",
+        "art21_1",
+        "art21_2",
+        "art22"
+      ],
+      "description": "art7_3 odvolanie súhlasu; art15 prístup; art16 oprava; art17 výmaz; art18 obmedzenie; art20 prenosnosť; art21_1 námietka (osobitná situácia); art21_2 námietka proti priamemu marketingu; art22 automatizované rozhodovanie"
+    },
+    "requestStatus": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sent",
+        "acknowledged",
+        "identity_requested",
+        "extended",
+        "answered",
+        "incomplete",
+        "reminder_sent",
+        "complaint_filed",
+        "closed_satisfied",
+        "closed_unsatisfied",
+        "withdrawn"
+      ]
+    },
+    "controllerCategory": {
+      "type": "string",
+      "enum": [
+        "bank",
+        "nonbank_lender",
+        "insurance",
+        "telecom",
+        "energy",
+        "retail",
+        "ecommerce",
+        "health",
+        "employer",
+        "public",
+        "other"
+      ]
+    },
+    "postalAddress": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "street",
+        "city",
+        "postalCode",
+        "country"
+      ],
+      "properties": {
+        "street": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "city": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "postalCode": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        }
+      }
+    },
+    "auditStamp": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "createdAt",
+        "updatedAt"
+      ],
+      "properties": {
+        "createdAt": {
+          "$ref": "#/$defs/dateTime"
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/dateTime"
+        }
+      }
+    }
+  }
+}

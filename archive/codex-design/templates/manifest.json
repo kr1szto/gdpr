@@ -1,0 +1,1105 @@
+{
+  "schemaVersion": 1,
+  "language": "sk",
+  "variables": [
+    {
+      "name": "meno_priezvisko",
+      "label": "Meno a priezvisko",
+      "source": "profile",
+      "required": true,
+      "sensitive": true
+    },
+    {
+      "name": "email",
+      "label": "E-mail evidovaný u firmy",
+      "source": "relationship",
+      "required": true,
+      "sensitive": true,
+      "help": "Ak vzťah nemá vlastný e-mail, použije sa predvolený e-mail z profilu."
+    },
+    {
+      "name": "zakaznicke_cislo",
+      "label": "Zákaznícke / zmluvné číslo",
+      "source": "relationship",
+      "required": false,
+      "sensitive": true,
+      "help": "Pomáha firme nájsť vás bez kópie dokladu."
+    },
+    {
+      "name": "telefon",
+      "label": "Telefónne číslo",
+      "source": "relationship",
+      "required": false,
+      "sensitive": true
+    },
+    {
+      "name": "adresa",
+      "label": "Adresa",
+      "source": "relationship",
+      "required": false,
+      "sensitive": true
+    },
+    {
+      "name": "datum_narodenia",
+      "label": "Dátum narodenia",
+      "source": "profile",
+      "required": false,
+      "sensitive": true,
+      "help": "Vkladá sa len ak ho výslovne zvolíte."
+    },
+    {
+      "name": "datum",
+      "label": "Dnešný dátum",
+      "source": "computed",
+      "required": true,
+      "help": "Formát D. M. RRRR."
+    },
+    {
+      "name": "miesto",
+      "label": "Miesto podpisu",
+      "source": "user_input",
+      "required": false
+    },
+    {
+      "name": "novy_prevadzkovatel",
+      "label": "Firma, ktorej sa majú údaje preniesť",
+      "source": "user_input",
+      "required": false
+    },
+    {
+      "name": "nespravne_udaje",
+      "label": "Ktoré údaje sú nesprávne",
+      "source": "user_input",
+      "required": false,
+      "multiline": true,
+      "sensitive": true
+    },
+    {
+      "name": "spravne_udaje",
+      "label": "Aké sú správne údaje",
+      "source": "user_input",
+      "required": false,
+      "multiline": true,
+      "sensitive": true
+    },
+    {
+      "name": "doklady_k_oprave",
+      "label": "Doklady, ktoré prikladáte",
+      "source": "user_input",
+      "required": false
+    },
+    {
+      "name": "podrobnosti_obmedzenia",
+      "label": "Podrobnosti k obmedzeniu",
+      "source": "user_input",
+      "required": false,
+      "multiline": true
+    },
+    {
+      "name": "namietane_spracuvanie",
+      "label": "Proti akému spracúvaniu namietate",
+      "source": "user_input",
+      "required": false,
+      "multiline": true
+    },
+    {
+      "name": "dovod_namietky",
+      "label": "Vaša konkrétna situácia (dôvod)",
+      "source": "user_input",
+      "required": false,
+      "multiline": true,
+      "sensitive": true,
+      "help": "Námietka podľa čl. 21 ods. 1 musí byť zdôvodnená vašou konkrétnou situáciou."
+    },
+    {
+      "name": "rozhodnutie_popis",
+      "label": "O aké rozhodnutie ide",
+      "source": "user_input",
+      "required": false,
+      "multiline": true,
+      "help": "Napr. zamietnutie žiadosti o úver zo dňa..."
+    },
+    {
+      "name": "rozhodnutie_datum",
+      "label": "Dátum rozhodnutia",
+      "source": "user_input",
+      "required": false
+    },
+    {
+      "name": "moje_stanovisko",
+      "label": "Vaše stanovisko k rozhodnutiu",
+      "source": "user_input",
+      "required": false,
+      "multiline": true
+    },
+    {
+      "name": "datum_povodnej_ziadosti",
+      "label": "Dátum pôvodnej žiadosti",
+      "source": "request",
+      "required": false
+    },
+    {
+      "name": "predmet_povodnej_ziadosti",
+      "label": "Predmet pôvodnej žiadosti",
+      "source": "request",
+      "required": false
+    },
+    {
+      "name": "text_povodnej_ziadosti",
+      "label": "Text pôvodnej žiadosti",
+      "source": "request",
+      "required": false,
+      "multiline": true,
+      "sensitive": true
+    },
+    {
+      "name": "datum_uplynutia_lehoty",
+      "label": "Dátum uplynutia lehoty",
+      "source": "computed",
+      "required": false
+    },
+    {
+      "name": "nova_lehota",
+      "label": "Nová lehota na vybavenie",
+      "source": "user_input",
+      "required": false,
+      "help": "Odporúčanie: 7 až 14 dní."
+    },
+    {
+      "name": "datum_odpovede",
+      "label": "Dátum odpovede firmy",
+      "source": "request",
+      "required": false
+    },
+    {
+      "name": "chybajuce_polozky",
+      "label": "Čo v odpovedi chýba",
+      "source": "user_input",
+      "required": false,
+      "multiline": true,
+      "help": "Aplikácia ponúkne kontrolný zoznam položiek čl. 15 ods. 1 písm. a) až h)."
+    },
+    {
+      "name": "overovacie_udaje",
+      "label": "Údaje na overenie totožnosti",
+      "source": "user_input",
+      "required": false,
+      "multiline": true,
+      "sensitive": true,
+      "help": "Napr. zákaznícke číslo, posledné 4 číslice účtu, dátum poslednej faktúry. Nie kópiu dokladu."
+    },
+    {
+      "name": "uoou_adresa",
+      "label": "Adresa ÚOOÚ SR",
+      "source": "computed",
+      "required": false,
+      "help": "⚠ OVERIŤ aktuálnu adresu na dataprotection.gov.sk"
+    },
+    {
+      "name": "prevadzkovatel_pravny_nazov",
+      "label": "Obchodné meno firmy",
+      "source": "controller",
+      "required": false
+    },
+    {
+      "name": "prevadzkovatel_ico",
+      "label": "IČO firmy",
+      "source": "controller",
+      "required": false
+    },
+    {
+      "name": "prevadzkovatel_adresa",
+      "label": "Sídlo firmy",
+      "source": "controller",
+      "required": false
+    },
+    {
+      "name": "uplatnene_prava",
+      "label": "Uplatnené práva",
+      "source": "request",
+      "required": false
+    },
+    {
+      "name": "opis_skutkoveho_stavu",
+      "label": "Čo sa stalo",
+      "source": "user_input",
+      "required": false,
+      "multiline": true
+    },
+    {
+      "name": "porusene_prava",
+      "label": "Ktoré práva boli porušené",
+      "source": "user_input",
+      "required": false
+    },
+    {
+      "name": "zoznam_priloh",
+      "label": "Zoznam príloh",
+      "source": "user_input",
+      "required": false,
+      "multiline": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "sektor",
+      "label": "Doplňujúce položky podľa typu firmy",
+      "minSelect": 0,
+      "maxSelect": 5
+    },
+    {
+      "id": "dovody_vymazu",
+      "label": "Dôvod výmazu",
+      "help": "Vyberte aspoň jeden dôvod, ktorý na vás sedí.",
+      "minSelect": 1,
+      "maxSelect": 4
+    },
+    {
+      "id": "dovody_obmedzenia",
+      "label": "Dôvod obmedzenia",
+      "minSelect": 1,
+      "maxSelect": 4
+    },
+    {
+      "id": "rozsah_suhlasu",
+      "label": "Ktoré súhlasy odvolať",
+      "minSelect": 1,
+      "maxSelect": 1
+    }
+  ],
+  "goals": [
+    {
+      "id": "chcem_vediet",
+      "label": "Chcem vedieť, čo o mne firma vie",
+      "templateId": "pristup_cl15",
+      "context": "new",
+      "recommendedFirst": true,
+      "description": "Dobrý prvý krok pri každej firme."
+    },
+    {
+      "id": "chcem_data_strojovo",
+      "label": "Chcem svoje údaje v súbore, ktorý viem ďalej použiť",
+      "templateId": "prenosnost_cl20",
+      "context": "new"
+    },
+    {
+      "id": "bez_reklam",
+      "label": "Nechcem od nich reklamy a ponuky",
+      "templateId": "marketing_cl21_2",
+      "context": "new"
+    },
+    {
+      "id": "nespravne_udaje",
+      "label": "Majú o mne nesprávne údaje",
+      "templateId": "oprava_cl16",
+      "context": "new"
+    },
+    {
+      "id": "vymazat",
+      "label": "Chcem, aby ma vymazali",
+      "templateId": "vymaz_cl17",
+      "context": "new"
+    },
+    {
+      "id": "obmedzit",
+      "label": "Chcem dočasne zastaviť používanie mojich údajov",
+      "templateId": "obmedzenie_cl18",
+      "context": "new"
+    },
+    {
+      "id": "nesuhlasim",
+      "label": "Nesúhlasím s tým, ako moje údaje používajú",
+      "templateId": "namietka_cl21_1",
+      "context": "new"
+    },
+    {
+      "id": "rozhodol_automat",
+      "label": "Rozhodol o mne počítač (úver, poistenie…)",
+      "templateId": "automat_cl22",
+      "context": "new"
+    },
+    {
+      "id": "neodpovedali",
+      "label": "Neodpovedali mi v lehote",
+      "templateId": "urgencia",
+      "context": "followup"
+    },
+    {
+      "id": "neuplna_odpoved",
+      "label": "Odpoveď je neúplná",
+      "templateId": "doplnenie",
+      "context": "followup"
+    },
+    {
+      "id": "chcu_overit",
+      "label": "Chcú overiť moju totožnosť",
+      "templateId": "odpoved_overenie",
+      "context": "followup"
+    },
+    {
+      "id": "staznost",
+      "label": "Chcem sa sťažovať na úrade",
+      "templateId": "podnet_uoou",
+      "context": "followup"
+    }
+  ],
+  "templates": [
+    {
+      "id": "pristup_cl15",
+      "version": 1,
+      "kind": "initial",
+      "title": "Čo o mne viete? (prístup k údajom a kópia)",
+      "description": "Firma vám musí povedať, aké údaje o vás má, na čo ich používa, komu ich dáva, ako dlho ich drží, a poslať vám ich kópiu.",
+      "rights": [
+        "art15"
+      ],
+      "subject": "Žiadosť o prístup k osobným údajom a o ich kópiu podľa čl. 15 GDPR",
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl15_uvod",
+          "required": true
+        },
+        {
+          "block": "cl15_potvrdenie",
+          "required": true
+        },
+        {
+          "block": "cl15_kopia",
+          "required": true
+        },
+        {
+          "block": "cl15_informacie",
+          "required": true
+        },
+        {
+          "block": "cl15_tretie_krajiny",
+          "defaultSelected": true,
+          "label": "Prenosy mimo EÚ"
+        },
+        {
+          "block": "sektor_banka",
+          "group": "sektor",
+          "defaultSelected": true,
+          "categories": [
+            "bank",
+            "nonbank_lender"
+          ],
+          "label": "Banka / úvery"
+        },
+        {
+          "block": "sektor_telekom",
+          "group": "sektor",
+          "defaultSelected": true,
+          "categories": [
+            "telecom"
+          ],
+          "label": "Telekom"
+        },
+        {
+          "block": "sektor_energie",
+          "group": "sektor",
+          "defaultSelected": true,
+          "categories": [
+            "energy"
+          ],
+          "label": "Energie"
+        },
+        {
+          "block": "sektor_poistovna",
+          "group": "sektor",
+          "defaultSelected": true,
+          "categories": [
+            "insurance"
+          ],
+          "label": "Poisťovňa"
+        },
+        {
+          "block": "sektor_obchod",
+          "group": "sektor",
+          "defaultSelected": true,
+          "categories": [
+            "retail",
+            "ecommerce"
+          ],
+          "label": "Obchod / e-shop"
+        },
+        {
+          "block": "cl15_format",
+          "defaultSelected": true,
+          "label": "Požadovaný formát kópie"
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "forma_odpovede",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "prenosnost_cl20",
+      "version": 1,
+      "kind": "initial",
+      "title": "Chcem svoje údaje v strojovo čitateľnej podobe (prenosnosť)",
+      "description": "Dostanete údaje, ktoré pochádzajú od vás, vo formáte, ktorý viete ďalej použiť (napr. pri prechode k inej firme). Nevzťahuje sa na všetky údaje — úplný prehľad dáva žiadosť o prístup.",
+      "rights": [
+        "art20"
+      ],
+      "subject": "Žiadosť o prenosnosť údajov podľa čl. 20 GDPR",
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl20_uvod",
+          "required": true
+        },
+        {
+          "block": "cl20_ziadost",
+          "required": true
+        },
+        {
+          "block": "cl20_popis_formatu",
+          "defaultSelected": true,
+          "label": "Požiadať o popis formátu"
+        },
+        {
+          "block": "cl20_priamy_prenos",
+          "defaultSelected": false,
+          "label": "Preniesť priamo inej firme"
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "userWarnings": [
+        "Právo na prenosnosť sa vzťahuje len na údaje, ktoré pochádzajú od vás a spracúvajú sa na základe súhlasu alebo zmluvy automatizovane. Interné hodnotenia firmy (napr. scoring) sem nepatria — tie získate žiadosťou o prístup."
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "oprava_cl16",
+      "version": 1,
+      "kind": "initial",
+      "title": "Majú o mne nesprávne údaje (oprava)",
+      "rights": [
+        "art16"
+      ],
+      "subject": "Žiadosť o opravu osobných údajov podľa čl. 16 GDPR",
+      "requiredVariables": [
+        "nespravne_udaje",
+        "spravne_udaje"
+      ],
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl16_ziadost",
+          "required": true
+        },
+        {
+          "block": "cl16_prilohy",
+          "defaultSelected": false,
+          "label": "Prikladám doklady"
+        },
+        {
+          "block": "oznamenie_prijemcom",
+          "defaultSelected": true,
+          "label": "Informovať aj ďalších príjemcov"
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "forma_odpovede",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "vymaz_cl17",
+      "version": 1,
+      "kind": "initial",
+      "title": "Chcem, aby ma vymazali (výmaz)",
+      "rights": [
+        "art17"
+      ],
+      "subject": "Žiadosť o vymazanie osobných údajov podľa čl. 17 GDPR",
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl17_uvod",
+          "required": true
+        },
+        {
+          "block": "cl17_a_nepotrebne",
+          "group": "dovody_vymazu",
+          "defaultSelected": true,
+          "label": "Údaje už nie sú potrebné (napr. zmluva skončila)"
+        },
+        {
+          "block": "cl17_b_suhlas",
+          "group": "dovody_vymazu",
+          "label": "Odvolávam súhlas"
+        },
+        {
+          "block": "cl17_c_namietka",
+          "group": "dovody_vymazu",
+          "label": "Namietam proti spracúvaniu"
+        },
+        {
+          "block": "cl17_d_nezakonne",
+          "group": "dovody_vymazu",
+          "label": "Spracúvanie je nezákonné"
+        },
+        {
+          "block": "cl17_ciastocne",
+          "required": true
+        },
+        {
+          "block": "oznamenie_prijemcom",
+          "defaultSelected": true,
+          "label": "Informovať aj ďalších príjemcov"
+        },
+        {
+          "block": "cl17_potvrdenie",
+          "required": true
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "forma_odpovede",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "userWarnings": [
+        "Ak ste u firmy stále zákazníkom, výmaz môže znamenať koniec služby alebo ho firma odmietne.",
+        "Banky, poisťovne a ďalšie firmy musia niektoré údaje zo zákona uchovávať (napr. 5 rokov podľa zákona proti praniu špinavých peňazí, 10 rokov podľa zákona o účtovníctve). Odmietnutie výmazu z tohto dôvodu nie je porušením GDPR.",
+        "Ak chcete najprv vedieť, čo o vás firma má, pošlite pred výmazom žiadosť o prístup. Po výmaze už kópiu nedostanete."
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "obmedzenie_cl18",
+      "version": 1,
+      "kind": "initial",
+      "title": "Chcem dočasne zastaviť používanie mojich údajov (obmedzenie)",
+      "rights": [
+        "art18"
+      ],
+      "subject": "Žiadosť o obmedzenie spracúvania osobných údajov podľa čl. 18 GDPR",
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl18_uvod",
+          "required": true
+        },
+        {
+          "block": "cl18_a_spravnost",
+          "group": "dovody_obmedzenia",
+          "label": "Spochybňujem správnosť údajov"
+        },
+        {
+          "block": "cl18_b_nezakonne",
+          "group": "dovody_obmedzenia",
+          "label": "Spracúvanie je nezákonné, ale nechcem výmaz"
+        },
+        {
+          "block": "cl18_c_pravne_naroky",
+          "group": "dovody_obmedzenia",
+          "label": "Údaje potrebujem kvôli právnemu sporu"
+        },
+        {
+          "block": "cl18_d_namietka",
+          "group": "dovody_obmedzenia",
+          "label": "Podal(a) som námietku"
+        },
+        {
+          "block": "cl18_podrobnosti",
+          "required": true
+        },
+        {
+          "block": "oznamenie_prijemcom",
+          "defaultSelected": true,
+          "label": "Informovať aj ďalších príjemcov"
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "forma_odpovede",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "requiredVariables": [
+        "podrobnosti_obmedzenia"
+      ],
+      "userWarnings": [
+        "Obmedzenie je dočasné opatrenie a platí len v situáciách uvedených v čl. 18 GDPR."
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "marketing_cl21_2",
+      "version": 1,
+      "kind": "initial",
+      "title": "Nechcem reklamy a ponuky (námietka proti marketingu)",
+      "description": "Proti marketingu môžete namietať kedykoľvek a bez udania dôvodu. Firma musí prestať.",
+      "rights": [
+        "art21_2",
+        "art7_3"
+      ],
+      "subject": "Námietka proti priamemu marketingu a odvolanie súhlasu (čl. 21 ods. 2 a čl. 7 ods. 3 GDPR)",
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl21_2_namietka_marketing",
+          "required": true
+        },
+        {
+          "block": "cl7_3_odvolanie_marketing",
+          "group": "rozsah_suhlasu",
+          "defaultSelected": true,
+          "label": "Odvolať marketingové súhlasy"
+        },
+        {
+          "block": "cl7_3_odvolanie_vsetky",
+          "group": "rozsah_suhlasu",
+          "label": "Odvolať všetky súhlasy",
+          "warning": "Odvolanie všetkých súhlasov môže obmedziť niektoré služby (napr. ak firma potrebuje súhlas na spracúvanie zdravotných údajov pri poistnej udalosti)."
+        },
+        {
+          "block": "cl21_2_potvrdenie",
+          "required": true
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "namietka_cl21_1",
+      "version": 1,
+      "kind": "initial",
+      "title": "Nesúhlasím s tým, ako firma používa moje údaje (námietka)",
+      "description": "Pre spracúvanie na základe oprávneného záujmu firmy. Musíte uviesť dôvod týkajúci sa vašej situácie a firma môže námietku odmietnuť, ak preukáže závažné dôvody.",
+      "rights": [
+        "art21_1"
+      ],
+      "subject": "Námietka proti spracúvaniu osobných údajov podľa čl. 21 ods. 1 GDPR",
+      "requiredVariables": [
+        "namietane_spracuvanie",
+        "dovod_namietky"
+      ],
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl21_1_namietka",
+          "required": true
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "forma_odpovede",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "automat_cl22",
+      "version": 1,
+      "kind": "initial",
+      "title": "Rozhodol o mne počítač (napr. zamietnutý úver alebo poistenie)",
+      "rights": [
+        "art22",
+        "art15"
+      ],
+      "subject": "Žiadosť týkajúca sa automatizovaného rozhodovania podľa čl. 22 a čl. 15 ods. 1 písm. h) GDPR",
+      "requiredVariables": [
+        "rozhodnutie_popis"
+      ],
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "cl22_ziadost",
+          "required": true
+        },
+        {
+          "block": "cl22_stanovisko",
+          "defaultSelected": false,
+          "label": "Pridať moje stanovisko"
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "overenie_totoznosti",
+          "required": true
+        },
+        {
+          "block": "lehota_a_bezplatnost",
+          "required": true
+        },
+        {
+          "block": "forma_odpovede",
+          "required": true
+        },
+        {
+          "block": "potvrdenie_prijatia",
+          "defaultSelected": true,
+          "label": "Požiadať o potvrdenie prijatia"
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "userWarnings": [
+        "Práva podľa čl. 22 ods. 3 sa uplatnia len vtedy, ak rozhodnutie bolo výlučne automatizované a má pre vás právne alebo podobne závažné účinky."
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "urgencia",
+      "version": 1,
+      "kind": "followup",
+      "title": "Firma neodpovedala v lehote (urgencia)",
+      "rights": [],
+      "subject": "URGENCIA: {{predmet_povodnej_ziadosti}}",
+      "requiredVariables": [
+        "datum_povodnej_ziadosti",
+        "predmet_povodnej_ziadosti",
+        "datum_uplynutia_lehoty",
+        "nova_lehota",
+        "text_povodnej_ziadosti"
+      ],
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "urgencia",
+          "required": true
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "zaver",
+          "required": true
+        },
+        {
+          "block": "kopia_povodnej",
+          "required": true
+        }
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "doplnenie",
+      "version": 1,
+      "kind": "followup",
+      "title": "Odpoveď je neúplná (žiadosť o doplnenie)",
+      "rights": [],
+      "subject": "Žiadosť o doplnenie odpovede: {{predmet_povodnej_ziadosti}}",
+      "requiredVariables": [
+        "datum_odpovede",
+        "datum_povodnej_ziadosti",
+        "predmet_povodnej_ziadosti",
+        "chybajuce_polozky"
+      ],
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "doplnenie_neuplnej",
+          "required": true
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "zaver",
+          "required": true
+        },
+        {
+          "block": "kopia_povodnej",
+          "defaultSelected": true,
+          "label": "Pripojiť pôvodnú žiadosť"
+        }
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "odpoved_overenie",
+      "version": 1,
+      "kind": "followup",
+      "title": "Firma chce overiť moju totožnosť",
+      "rights": [],
+      "subject": "Re: overenie totožnosti — {{predmet_povodnej_ziadosti}}",
+      "requiredVariables": [
+        "datum_odpovede",
+        "datum_povodnej_ziadosti",
+        "overovacie_udaje"
+      ],
+      "parts": [
+        {
+          "block": "oslovenie",
+          "required": true
+        },
+        {
+          "block": "odpoved_overenie",
+          "required": true
+        },
+        {
+          "block": "identifikacia",
+          "required": true
+        },
+        {
+          "block": "zaver",
+          "required": true
+        }
+      ],
+      "userWarnings": [
+        "Kópiu občianskeho preukazu neposielajte automaticky. Ak ju firma po vysvetlení stále vyžaduje, zakryte všetko okrem mena, fotografie a platnosti."
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "id": "podnet_uoou",
+      "version": 1,
+      "kind": "complaint",
+      "title": "Podať podnet na Úrad na ochranu osobných údajov",
+      "description": "Pomôcka na prípravu návrhu. Podanie musí byť podpísané (elektronicky cez slovensko.sk alebo na papieri). Odporúčame použiť aj oficiálny formulár úradu.",
+      "rights": [],
+      "subject": "Návrh na začatie konania o ochrane osobných údajov",
+      "requiredVariables": [
+        "adresa",
+        "prevadzkovatel_pravny_nazov",
+        "prevadzkovatel_adresa",
+        "datum_povodnej_ziadosti",
+        "uplatnene_prava",
+        "opis_skutkoveho_stavu",
+        "porusene_prava",
+        "zoznam_priloh",
+        "miesto",
+        "uoou_adresa"
+      ],
+      "parts": [
+        {
+          "block": "podnet_hlavicka",
+          "required": true
+        },
+        {
+          "block": "podnet_navrhovatel",
+          "required": true
+        },
+        {
+          "block": "podnet_proti_komu",
+          "required": true
+        },
+        {
+          "block": "podnet_predmet",
+          "required": true
+        },
+        {
+          "block": "podnet_dokazy",
+          "required": true
+        },
+        {
+          "block": "podnet_navrh",
+          "required": true
+        },
+        {
+          "block": "podnet_podpis",
+          "required": true
+        }
+      ],
+      "userWarnings": [
+        "⚠ Náležitosti návrhu (§ 100 zákona č. 18/2018 Z. z.) a spôsob podania treba overiť na webe úradu. Šablóna nenahrádza oficiálny formulár.",
+        "Priložte kópiu svojej žiadosti a doklad o jej odoslaní (napr. e-mail z archívu), prípadne odpoveď firmy."
+      ],
+      "legalReview": {
+        "status": "unreviewed"
+      }
+    }
+  ]
+}

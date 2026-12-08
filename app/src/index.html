@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vyberte spoločnosti, pripravte žiadosť podľa GDPR a odošlite ju správnym kontaktom.">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>GDPR asistent</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap masthead-inner">
+    <a class="brand" href="/" aria-label="GDPR asistent, úvod"><span class="monogram" aria-hidden="true">G</span> GDPR asistent</a>
+    <nav class="site-nav" aria-label="Sekcie"><a href="#ziadost" id="wizard-link">Sprievodca</a><a href="#historia" id="history-link">História žiadostí</a></nav>
+  </div></header>
+  <main class="wrap">
+    <div id="wizard-view">
+    <section class="intro">
+      <h1>Vaše údaje, vaše práva.</h1>
+      <p>Vyberte spoločnosti a pripravte si žiadosti podľa GDPR. Rovnakú žiadosť môžete poslať viacerým spoločnostiam v skrytej kópii.</p>
+    </section>
+    <nav aria-label="Postup" class="steps" id="steps"></nav>
+    <div class="layout">
+      <section class="card stage" id="stage" aria-labelledby="stage-title"></section>
+      <aside class="card summary">
+        <h2>Vaša žiadosť</h2>
+        <div id="summary"></div>
+      </aside>
+    </div>
+    </div>
+    <section id="history-view" class="card stage history-view" aria-labelledby="history-title" hidden></section>
+    <p id="notice" class="notice" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="wrap">Právne informácie a postupy nájdete na <a href="https://www.dataprotection.gov.sk/sk/dotknute-osoby/prava-dotknutych-osob-slovensko/" target="_blank" rel="noopener noreferrer">Úrade na ochranu osobných údajov SR</a>.</footer>
+</body>
+</html>
